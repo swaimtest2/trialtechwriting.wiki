@@ -40,3 +40,10 @@ Then put each column's text between | keys to match the headers. You can't forma
 ---|---
 | Category 1 | Put explainer text here.|
 | Category 2 | The rows will automatically alternate gray and white. |
+
+## Pictures
+
+## Mail List
+The syntax is: [link text] (mailto:emailaddress)
+
+**Example:** Mail me at [EMAIL@GMAIL.COM](mailto:email@gmail.com)
